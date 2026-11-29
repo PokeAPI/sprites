@@ -444,3 +444,4 @@ This directory hosts elemental type badges (`name_icon`) and symbol icons (`symb
 - [KingOfThe-X-Roads](https://www.deviantart.com/kingofthe-x-roads) for providing the front_default sprites for generation 9.
 - [x.com/DoveKyle](https://x.com/DoveKyle)/[github.com/kyledovey](https://github.com/kyledovey) for providing the back_default, back_shiny and z-a mega sprites for generation 9.
 - Pokémon sprites for all games from Pokémon: Let’s Go Pikachu & Let’s Go Eevee onward were rendered by [FallenDeity](https://github.com/FallenDeity) from original game assets.
+- Caruban, Lucidious89, and all contributors to the [Animated Pokemon Sprites pack/plugin](https://eeveeexpo.com/resources/1544/) for the Gen 6-9 Gen 5-style animated sprites (for the full contributor breakdown, see the linked resource page).
