@@ -421,8 +421,7 @@ KNOWN_SPRITE_EXCLUSION_RULES: list[dict[str, Any]] = [
             902,   # Basculegion (female is separate form ID 10248)
         )
     ],
-    # Regional and battle-only forms absent in Champions:
-    # 10116: Greninja Battle Bond (ability form)
+    # Regional forms absent in Champions:
     # 10166: Farfetch'd Galar (only Sirfetch'd 865 and Kanto Farfetch'd 83 exist)
     # 10168: Mr. Mime Galar (only Mr. Rime 866 and Kanto Mr. Mime 122 exist)
     # 10234: Qwilfish Hisui (only Overqwil 904 and Johto Qwilfish 211 exist)
@@ -432,7 +431,7 @@ KNOWN_SPRITE_EXCLUSION_RULES: list[dict[str, Any]] = [
             "labels": SPRITE_EXCL_ALL_VIEWS,
             "games": ["champions"],
         }
-        for pid in (10116, 10166, 10168, 10234)
+        for pid in (10166, 10168, 10234)
     ],
 ]
 
